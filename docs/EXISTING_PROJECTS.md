@@ -4,7 +4,7 @@ Keep your existing Git history, release process and project instructions. You ca
 
 ## Add the skills
 
-From a local checkout of **Codex Project Starter**, run the preview with Python 3.9 or newer. Replace the example path with the root of your existing Git checkout. Quoting the path also works for folders with spaces.
+From a local checkout of **Codex DevKit**, run the preview with Python 3.9 or newer. Replace the example path with the root of your existing Git checkout. Quoting the path also works for folders with spaces.
 
 ```sh
 python scripts/install-skills.py "../my-existing-app"
