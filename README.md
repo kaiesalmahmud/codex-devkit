@@ -4,6 +4,8 @@ Start a website, app, service or command-line tool with Codex. This template inc
 
 ## Start a project
 
+**[Follow the step-by-step walkthrough](docs/WALKTHROUGH.md)** for a sample app from idea to deployment, or jump to the [skills cheat sheet](docs/WALKTHROUGH.md#skills-cheat-sheet).
+
 1. Choose **Use this template → Create a new repository** on GitHub. Pick a name and visibility, then clone the new repository and open its root in Codex.
 2. Paste the prompt below and replace the example with your idea.
 3. Review the first demo and its acceptance criteria. When ready, ask Codex to build it and document the exact setup and test commands.

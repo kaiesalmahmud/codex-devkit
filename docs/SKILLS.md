@@ -1,5 +1,7 @@
 # Using skills in Codex
 
+See the [StudyFlow walkthrough](WALKTHROUGH.md) for copyable prompts from idea to deployment, or jump to the [skills cheat sheet](WALKTHROUGH.md#skills-cheat-sheet).
+
 A skill is a reusable set of instructions for a particular task. The root [AGENTS.md](../AGENTS.md) covers everyday work. These two skills travel with the repository under [OpenAI's repository skill convention](https://developers.openai.com/codex/skills/).
 
 | Local skill | Example request |
