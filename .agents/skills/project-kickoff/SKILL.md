@@ -9,7 +9,9 @@ Find the first person who will use the product, the task they need to finish, an
 
 Use one realistic example to walk through the main flow and a failure or recovery path. Cut scope until one end-to-end outcome can be demonstrated. Put deferred ideas in Later.
 
-Fill the relevant sections of docs/PRODUCT.md, DESIGN.md, ARCHITECTURE.md and ROADMAP.md unless the user wants discussion only. Include observable acceptance criteria. Recommend the simplest stack that meets the constraints and flag recurring costs or sensitive data. Record accepted tradeoffs in docs/DECISIONS.md. Keep proposals distinct from decisions.
+For a new initiative inside an existing product, follow its planning conventions and preserve its README and existing docs. Keep proposals in chat unless documentation changes are requested.
+
+For a new starter copy, fill the relevant sections of docs/PRODUCT.md, DESIGN.md, ARCHITECTURE.md and ROADMAP.md unless the user wants discussion only. Include observable acceptance criteria. Recommend the simplest stack that meets the constraints and flag recurring costs or sensitive data. Record accepted tradeoffs in docs/DECISIONS.md. Keep proposals distinct from decisions.
 
 In a new project copy, replace the starter introduction and reuse instructions in README.md with the project name, purpose, status and links to the docs. Only document runnable commands once verified. Preserve the reusable starter itself when planning a hypothetical example.
 

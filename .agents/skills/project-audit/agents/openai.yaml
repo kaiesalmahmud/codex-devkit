@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Audit"
+  short_description: "Review existing projects and prioritize improvements"
+  default_prompt: "Use $project-audit to review this project without editing files and recommend the first improvement."

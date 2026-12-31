@@ -2,11 +2,12 @@
 
 Read the README and the documents relevant to the task. The starter has no chosen stack. In a populated project, inspect the source, manifests and CI to confirm what actually runs.
 
-## Starting a project
+## Starting or improving a project
 
 - For guided progression, resuming a walkthrough or choosing the next skill, use [Project Guide](.agents/skills/project-guide/SKILL.md). For initial planning alone, use the [kickoff workflow](.agents/skills/project-kickoff/SKILL.md). Skip onboarding for a focused change or a question.
+- For an existing codebase, preserve its conventions, build process and data contracts. Use [Project Audit](.agents/skills/project-audit/SKILL.md) for a read-only assessment. Keep findings in chat unless saving them is requested. See [existing project setup](docs/EXISTING_PROJECTS.md) for selective adoption.
 - Build the smallest complete user flow that meets the request. Prefer existing tools and conventions. Explain significant new dependencies, paid services or maintenance costs.
-- When the first implementation lands, replace the starter README instructions with verified prerequisites, configuration, run, build and test commands. Add stack-specific guidance here as needed.
+- In a new project copy, replace the starter README instructions when the first implementation lands. Include verified prerequisites, configuration, run, build and test commands. Preserve working documentation in existing projects.
 
 ## Making changes
 

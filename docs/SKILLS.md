@@ -2,11 +2,12 @@
 
 See the [StudyFlow walkthrough](WALKTHROUGH.md) for copyable prompts from idea to deployment, or jump to the [skills cheat sheet](WALKTHROUGH.md#skills-cheat-sheet).
 
-A skill is a reusable set of instructions for a particular task. The root [AGENTS.md](../AGENTS.md) covers everyday work. These three skills travel with the repository under [OpenAI's repository skill convention](https://developers.openai.com/codex/skills/).
+A skill is a reusable set of instructions for a particular task. The root [AGENTS.md](../AGENTS.md) covers everyday work. These four skills follow [OpenAI's repository skill convention](https://developers.openai.com/codex/skills/). You can [add them to an existing project](EXISTING_PROJECTS.md) without replacing its instructions.
 
 | Local skill | Example request |
 | --- | --- |
 | [Project Guide](../.agents/skills/project-guide/SKILL.md) | `$project-guide We have a working prototype. What phase comes next and which Matt Pocock skill would help?` |
+| [Project Audit](../.agents/skills/project-audit/SKILL.md) | `$project-audit Review the data export flow. Identify reproducible problems and rank the fixes. Read only.` |
 | [Project Kickoff](../.agents/skills/project-kickoff/SKILL.md) | `$project-kickoff Plan a private recipe organizer for my family. Keep hosting costs low.` |
 | [Verify Feature](../.agents/skills/verify-feature/SKILL.md) | `$verify-feature Check that saved recipes survive a reload and invalid entries can be corrected.` |
 

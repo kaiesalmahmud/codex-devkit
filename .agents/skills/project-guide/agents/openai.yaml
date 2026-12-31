@@ -1,4 +1,4 @@
 interface:
   display_name: "Project Guide"
-  short_description: "Walk through each phase and choose the next skill"
-  default_prompt: "Use $project-guide to find my current phase and guide me through the next step."
+  short_description: "Start a new project or improve an existing one"
+  default_prompt: "Use $project-guide to assess where this project stands and guide me through the next decision."
