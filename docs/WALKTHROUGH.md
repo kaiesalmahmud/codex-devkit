@@ -4,15 +4,28 @@ Follow **StudyFlow**, a web app for students tracking assignments, through its f
 
 [Start](#1-create-a-project) · [Design](#4-try-a-prototype) · [GitHub issues](#6-publish-the-specification) · [Build](#8-implement-one-ticket) · [Deploy](#10-deploy-the-first-release) · [Skills cheat sheet](#skills-cheat-sheet)
 
-**Short route for a small site** — Create the project, plan one outcome, build a demo, verify it and deploy. You can skip formal tickets and use the two [local skills](SKILLS.md) without Matt Pocock's plugin.
+**Short route for a small site** — Create the project, plan one outcome, build a demo, verify it and deploy. You can skip formal tickets and use the [local skills](SKILLS.md) without Matt Pocock's plugin.
 
 **Full route for an app** — Work through steps 1–7 once for the release, repeat 8–9 per ticket, then deploy and maintain it. Use the checkpoints to decide when to move on.
+
+## Follow along in Codex
+
+After opening a new project copy, use [Project Guide](../.agents/skills/project-guide/SKILL.md) to work through this walkthrough conversationally. Pick any starting point.
+
+| Goal | Paste into Codex |
+| --- | --- |
+| Start from an idea | `$project-guide I want to help students track deadlines. Ask one question at a time and recommend a skill when it helps.` |
+| Resume work | `$project-guide Check the roadmap and current branch. What have we verified and what should we do next?` |
+| Skip ahead | `$project-guide Start at phase 10. Review deployment readiness without publishing anything.` |
+| Choose a skill | `$project-guide I have a spec but no tickets. Recommend one skill and explain what it will change. Advice only.` |
+
+Reply in plain language as you go. Ask for a resume prompt before switching chats, especially if your decisions are still only in the conversation.
 
 ## 1. Create a project
 
 1. On the [starter repository](https://github.com/kaiesalmahmud/test-rep-2), select **Use this template → Create a new repository**. For this example, choose `studyflow` and keep it private while experimenting.
 2. In GitHub Desktop, select **File → Clone repository**, choose the new repository and click **Clone**.
-3. Open the new folder in Codex. Type `$` to see available skills. The two local skills come with the files. Matt's plugin is installed per Codex profile. See [setup instructions](SKILLS.md) on a new machine.
+3. Open the new folder in Codex. Type `$` to see available skills. The three local skills come with the files. Matt's plugin is installed per Codex profile. See [setup instructions](SKILLS.md) on a new machine.
 4. Run the following in the new project's Codex chat. This can create missing GitHub labels.
 
 ```text
@@ -238,6 +251,7 @@ Type `$` in Codex to select a skill. **Local** skills ship with the template. Al
 
 | When you want to… | Use | Expected result |
 | --- | --- | --- |
+| Find the next step | `$project-guide` **Local** | Current phase, skill recommendation and checkpoint |
 | Start a project | `$project-kickoff` **Local** | Scope, project docs and first demo |
 | Explore an idea | `$grill-me` | Questions that test assumptions |
 | Refine a feature | `$grill-with-docs` | Agreed terms and documented decisions |

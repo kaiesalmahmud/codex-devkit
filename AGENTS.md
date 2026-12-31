@@ -4,7 +4,7 @@ Read the README and the documents relevant to the task. The starter has no chose
 
 ## Starting a project
 
-- For a new idea, use the [kickoff workflow](.agents/skills/project-kickoff/SKILL.md). Skip onboarding for a focused change or a question.
+- For guided progression, resuming a walkthrough or choosing the next skill, use [Project Guide](.agents/skills/project-guide/SKILL.md). For initial planning alone, use the [kickoff workflow](.agents/skills/project-kickoff/SKILL.md). Skip onboarding for a focused change or a question.
 - Build the smallest complete user flow that meets the request. Prefer existing tools and conventions. Explain significant new dependencies, paid services or maintenance costs.
 - When the first implementation lands, replace the starter README instructions with verified prerequisites, configuration, run, build and test commands. Add stack-specific guidance here as needed.
 

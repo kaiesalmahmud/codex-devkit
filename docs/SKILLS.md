@@ -2,10 +2,11 @@
 
 See the [StudyFlow walkthrough](WALKTHROUGH.md) for copyable prompts from idea to deployment, or jump to the [skills cheat sheet](WALKTHROUGH.md#skills-cheat-sheet).
 
-A skill is a reusable set of instructions for a particular task. The root [AGENTS.md](../AGENTS.md) covers everyday work. These two skills travel with the repository under [OpenAI's repository skill convention](https://developers.openai.com/codex/skills/).
+A skill is a reusable set of instructions for a particular task. The root [AGENTS.md](../AGENTS.md) covers everyday work. These three skills travel with the repository under [OpenAI's repository skill convention](https://developers.openai.com/codex/skills/).
 
 | Local skill | Example request |
 | --- | --- |
+| [Project Guide](../.agents/skills/project-guide/SKILL.md) | `$project-guide We have a working prototype. What phase comes next and which Matt Pocock skill would help?` |
 | [Project Kickoff](../.agents/skills/project-kickoff/SKILL.md) | `$project-kickoff Plan a private recipe organizer for my family. Keep hosting costs low.` |
 | [Verify Feature](../.agents/skills/verify-feature/SKILL.md) | `$verify-feature Check that saved recipes survive a reload and invalid entries can be corrected.` |
 
@@ -13,7 +14,7 @@ Type `$` in Codex to find a skill. If a new skill is missing, reopen the project
 
 ## Optional extension from Matt Pocock
 
-[Matt Pocock's collection](https://github.com/mattpocock/skills) offers more specialized engineering workflows. It is separate from the two skills above. Review the instructions before installing, especially workflows that interact with issue trackers or pull requests.
+[Matt Pocock's collection](https://github.com/mattpocock/skills) offers more specialized engineering workflows. Project Guide recommends relevant skills as you go. If a skill is unavailable, the guide can walk you through the work directly.
 
 The template already includes the [GitHub Issues configuration](agents/issue-tracker.md), [triage labels](agents/triage-labels.md) and [domain conventions](agents/domain.md). New projects inherit those files. The plugin is installed once per Codex user profile.
 
