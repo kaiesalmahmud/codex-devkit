@@ -1,43 +1,58 @@
-# Project starter
+# Codex Project Starter
 
-Start a website, app, service or command-line tool with Codex. This template includes planning documents and three project skills. There is no runtime, package manager or app code to install yet.
+Turn an idea into a first working demo with Codex. This GitHub template gives you a guided interview, a place to record decisions, and a way to check that each feature works. Choose the language, framework, and hosting provider when you know what the project needs.
 
-## Start a project
+**[Use this template](https://github.com/kaiesalmahmud/codex-project-starter/generate)** · [StudyFlow walkthrough](docs/WALKTHROUGH.md) · [Skills cheat sheet](docs/WALKTHROUGH.md#skills-cheat-sheet)
 
-Choose **Use this template → Create a new repository** on GitHub. Pick a name and visibility, then clone the new repository and open its root in Codex. For interactive guidance, try this prompt.
+## Quick start
 
-> $project-guide I want to build a study group scheduler. Guide me one step at a time and recommend the right skill as we go.
+1. Select **Use this template → Create a new repository**. Choose a name and visibility.
+2. Clone **your new repository** with GitHub Desktop or Git, then open its root folder in Codex.
+3. Paste the prompt below, replacing the example with your idea. The three local skills come with the repository. No package installation is needed to start planning.
 
-To pick up later, try `$project-guide Resume from my roadmap and current branch.` You can also [read the full walkthrough](docs/WALKTHROUGH.md) or jump to the [skills cheat sheet](docs/WALKTHROUGH.md#skills-cheat-sheet).
+```text
+$project-guide I want to build a study group scheduler. Help me decide
+what to build first. Ask one question at a time and keep the plan local.
+```
 
-### Quick start with just the kickoff skill
+A useful first demo could let a student vote for one meeting time, reload the page, and see that their vote counted exactly once. Once you've agreed on a demo, try this follow-up.
 
-1. Paste the prompt below and replace the example with your idea.
-2. Review the first demo and its acceptance criteria. When ready, ask Codex to build it and document the exact setup and test commands.
-3. Run `$verify-feature` with the name of the feature. Review any unverified behavior before sharing the result.
+```text
+Build the first demo from our roadmap. Run it locally, verify the
+acceptance criteria, and document the setup and test commands in README.md.
+```
 
-> $project-kickoff I want a website where a study group can pick a meeting time. Ask me one question at a time, recommend a simple approach, and fill in the project docs. Plan only for now.
+## Choose a starting point
 
-To build the first demo, try this follow-up.
+| If you want to… | Use | What you get |
+| --- | --- | --- |
+| Start or resume a project | [`$project-guide`](.agents/skills/project-guide/SKILL.md) | The next decision, a recommendation, and a checkpoint |
+| Scope a first release | [`$project-kickoff`](.agents/skills/project-kickoff/SKILL.md) | A product brief, a first demo, and a list of what can wait |
+| Check a finished feature | [`$verify-feature`](.agents/skills/verify-feature/SKILL.md) | Evidence for each requirement, failures, and anything still unverified |
 
-> Build the first roadmap item. Run it locally, test the acceptance criteria, and update the README so I can run it myself.
+To resume in a fresh chat, try `$project-guide Read the roadmap and current branch. What have we verified, and what comes next?`
 
-## Optional GitHub workflow
+## Optional workflow with Matt Pocock’s skills
 
-With Matt Pocock's plugin installed in Codex, use `$to-spec` to publish an agreed plan to the new project's GitHub Issues and `$to-tickets` to split it into linked tasks. The [skills guide](docs/SKILLS.md) covers setup and examples. All three local skills work independently.
+[Matt Pocock’s plugin](https://github.com/mattpocock/skills) adds interviews, specifications, ticket planning, test-driven development, and code review. Install it once per Codex profile using the [skills setup guide](docs/SKILLS.md). Project Guide can also walk you through the work without the plugin.
 
-## Project guide
+For a larger app, use `$grill-with-docs` to resolve open questions. When you're ready to share the plan, `$to-spec` publishes a parent issue and `$to-tickets` creates linked tasks. Verify that `origin` points to your new repository before publishing. See [GitHub Issues setup](docs/agents/issue-tracker.md) for permissions and [triage labels](docs/agents/triage-labels.md).
 
-| File | What belongs here |
+## Where project decisions live
+
+| File | What to record |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | Working agreements for Codex |
-| [Product](docs/PRODUCT.md) | Who needs it, why, and first release scope |
-| [Design](docs/DESIGN.md) | User flow, interaction and recovery |
-| [Architecture](docs/ARCHITECTURE.md) | Stack, data, configuration and operations |
-| [Roadmap](docs/ROADMAP.md) | Next demo and acceptance checks |
-| [Decisions](docs/DECISIONS.md) | Important choices and tradeoffs |
-| [Skills](docs/SKILLS.md) | Local workflows and Matt Pocock's optional plugin |
+| [AGENTS.md](AGENTS.md) | How Codex should work in this project |
+| [Product](docs/PRODUCT.md) | Who the product serves and what the first release includes |
+| [Design](docs/DESIGN.md) | User journeys, interface states, and error recovery |
+| [Architecture](docs/ARCHITECTURE.md) | Technology choices, data access, and deployment |
+| [Roadmap](docs/ROADMAP.md) | The next demo, acceptance checks, and completed work |
+| [Decisions](docs/DECISIONS.md) | Why important choices were made and when to revisit them |
 
-## Reuse and maintenance
+The [12-step walkthrough](docs/WALKTHROUGH.md) follows StudyFlow, a student assignment tracker, from the first interview through deployment. Its prompts and stack are examples you can adapt.
 
-Changes to this starter do not automatically reach projects created from it. Keep general improvements here and product-specific decisions in each copy. Review the [MIT license](LICENSE) before distributing a new project and retain required notices.
+## Reuse and license
+
+Each new repository is independent. Later changes to this starter won't automatically reach existing projects. Once you have working code, tailor this README to your project and keep the run and test commands current.
+
+Released under the [MIT License](LICENSE). Retain the required notices when reusing the template.

@@ -23,7 +23,7 @@ Reply in plain language as you go. Ask for a resume prompt before switching chat
 
 ## 1. Create a project
 
-1. On the [starter repository](https://github.com/kaiesalmahmud/test-rep-2), select **Use this template → Create a new repository**. For this example, choose `studyflow` and keep it private while experimenting.
+1. On the [starter repository](https://github.com/kaiesalmahmud/codex-project-starter), select **Use this template → Create a new repository**. For this example, choose `studyflow` and keep it private while experimenting.
 2. In GitHub Desktop, select **File → Clone repository**, choose the new repository and click **Clone**.
 3. Open the new folder in Codex. Type `$` to see available skills. The three local skills come with the files. Matt's plugin is installed per Codex profile. See [setup instructions](SKILLS.md) on a new machine.
 4. Run the following in the new project's Codex chat. This can create missing GitHub labels.
