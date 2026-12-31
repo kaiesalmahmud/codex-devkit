@@ -13,14 +13,18 @@ Type `$` in Codex to find a skill. If a new skill is missing, reopen the project
 
 [Matt Pocock's collection](https://github.com/mattpocock/skills) offers more specialized engineering workflows. It is separate from the two skills above. Review the instructions before installing, especially workflows that interact with issue trackers or pull requests.
 
-For the auto-updating plugin, run these commands in a terminal with the Codex CLI installed.
+The template already includes the [GitHub Issues configuration](agents/issue-tracker.md), [triage labels](agents/triage-labels.md) and [domain conventions](agents/domain.md). New projects inherit those files. The plugin is installed once per Codex user profile.
+
+On a machine without the plugin, run these commands in a terminal with the Codex CLI installed.
 
 ```sh
 codex plugin marketplace add mattpocock/skills
 codex plugin add mattpocock-skills@mattpocock
 ```
 
-In each new project, select `setup-matt-pocock-skills` from the Codex skill picker. Choose where tickets live, which labels to use and where documentation belongs. For a solo project, start with local files and the existing `docs/` folder. Review the resulting instructions for overlap with AGENTS.md.
+Open a fresh Codex session in the new clone. Use the GitHub connector or authenticate the GitHub CLI with `gh auth login`. To check the setup, ask Codex to verify the current project and initialize any missing triage labels without opening issues. Label creation requires write access. Rerun `$setup-matt-pocock-skills` only to change the setup.
+
+Try `$grill-with-docs` to refine the plan. When ready to publish on GitHub, use `$to-spec` and then `$to-tickets`. For private brainstorming, use `$project-kickoff` and keep the plan in the working tree.
 
 | When | Skill to select | Example request |
 | --- | --- | --- |

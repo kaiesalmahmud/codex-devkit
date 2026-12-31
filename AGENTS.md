@@ -15,6 +15,20 @@ Read the README and the documents relevant to the task. The starter has no chose
 - For user interfaces, include accessible controls, clear feedback and recovery from errors. Check relevant screen sizes and keyboard access.
 - Keep the [roadmap](docs/ROADMAP.md) aligned with delivered behavior. Record significant accepted tradeoffs in [decisions](docs/DECISIONS.md). Update other docs when their content changes.
 
+## Agent skills
+
+### Issue tracker
+
+Use the current project's GitHub Issues for specs and tickets. Verify the target and initialize missing labels on first use as described in [issue tracking](docs/agents/issue-tracker.md).
+
+### Triage labels
+
+Use the five [default triage labels](docs/agents/triage-labels.md). Keep pull requests out of the triage queue.
+
+### Domain docs
+
+Use a single project glossary and architecture decision records following [domain documentation](docs/agents/domain.md).
+
 ## Verification
 
 Use the project's documented checks. Add regression coverage for fixes where practical. For a completed feature, follow the [verification workflow](.agents/skills/verify-feature/SKILL.md). For documentation changes, check links and run `git diff --check`. Report what changed, what was tested and anything that remains unverified.

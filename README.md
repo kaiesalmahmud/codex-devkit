@@ -15,6 +15,10 @@ To build the first demo, try this follow-up.
 
 > Build the first roadmap item. Run it locally, test the acceptance criteria, and update the README so I can run it myself.
 
+## Optional GitHub workflow
+
+With Matt Pocock's plugin installed in Codex, use `$to-spec` to publish an agreed plan to the new project's GitHub Issues and `$to-tickets` to split it into linked tasks. The [skills guide](docs/SKILLS.md) covers setup and examples. Both local skills also work independently.
+
 ## Project guide
 
 | File | What belongs here |
