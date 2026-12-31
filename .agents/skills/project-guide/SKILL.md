@@ -18,9 +18,17 @@ Act as a coach. Use the user's own project and vocabulary. Read the relevant pha
 
 Give the phase number and name, a brief reason grounded in the project, one recommended action and the observable result that completes it. Recommend one skill at a time, naming its source and why it fits. If ordinary Codex work fits better, say so. Offer a tailored copyable prompt when useful. For a skill-selection question, stop after the recommendation.
 
-For interactive coaching, start the current step in the same reply. Ask one meaningful question at a time with a suggested answer when useful. Let the user reply naturally, skip, go back or switch to hands-on work. Once the outcome is clear, summarize it and move to the next relevant step. Avoid reciting the entire guide or requiring the user to retype a prompt. For an explicitly requested task, perform the authorized work and verify it.
+For interactive coaching, start the current step in the same reply. If a decision is missing, give the recommendation and a concrete example first. End with exactly one question about one decision, then wait. Count the whole turn, including any interactive prompt. Avoid bundled questions, a second request for confirmation, or an invitation to continue. If nothing needs a decision, ask no question.
 
-Check available skills before suggesting direct invocation. Read the selected skill's instructions when using it. If unavailable, explain the equivalent step in plain language and offer [setup instructions](../../../docs/SKILLS.md). Do not claim to have run an unavailable skill. The guide works without the plugin.
+Let the user skip, go back or switch to hands-on work. Carry their answers forward. Once the outcome is clear, summarize it and move to the next relevant step. Avoid reciting the entire guide or requiring the user to retype a prompt. For an explicitly requested task, perform the authorized work and verify it.
+
+## Check skill availability
+
+Check the current session's skill list, including plugin-qualified names, before suggesting direct invocation. Read the selected skill's instructions when using it. A missing listing only tells you about this session.
+
+- If a recommended skill is missing, check available read-only installation evidence when permitted. For Matt's plugin, look for `mattpocock-skills@mattpocock` in the local Codex plugin inventory or check its specific enabled setting and installed manifest for the skill. Avoid exposing unrelated configuration. A cached file alone does not prove activation.
+- If installed but absent from the session, say so and suggest reopening Codex if useful. If disabled, report that separately. If installation cannot be verified, say only that the skill is unavailable in this session. Only describe it as uninstalled or recommend installation when confirmed by the plugin inventory.
+- You can still name the best fit and explain the equivalent next action in plain language. Offer [setup help](../../../docs/SKILLS.md) when relevant. Never claim to have invoked a missing skill or interrupt coaching for an optional installation.
 
 ## Phase map
 
