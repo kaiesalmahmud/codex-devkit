@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Feature"
+  short_description: "Check a feature against its acceptance criteria"
+  default_prompt: "Use $verify-feature to check the latest feature against its acceptance criteria."

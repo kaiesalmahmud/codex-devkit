@@ -1,0 +1,23 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Local tools and operating systems
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vs/
+
+# Dependencies and generated output
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.next/
+dist/
+coverage/

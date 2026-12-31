@@ -1,0 +1,20 @@
+# Working in this repository
+
+Read the README and the documents relevant to the task. The starter has no chosen stack. In a populated project, inspect the source, manifests and CI to confirm what actually runs.
+
+## Starting a project
+
+- For a new idea, use the [kickoff workflow](.agents/skills/project-kickoff/SKILL.md). Skip onboarding for a focused change or a question.
+- Build the smallest complete user flow that meets the request. Prefer existing tools and conventions. Explain significant new dependencies, paid services or maintenance costs.
+- When the first implementation lands, replace the starter README instructions with verified prerequisites, configuration, run, build and test commands. Add stack-specific guidance here as needed.
+
+## Making changes
+
+- Inspect the working tree first. Preserve unrelated edits and keep changes focused.
+- Keep credentials and personal data out of source, fixtures, screenshots and logs. Document required variables with dummy values in an example file.
+- For user interfaces, include accessible controls, clear feedback and recovery from errors. Check relevant screen sizes and keyboard access.
+- Keep the [roadmap](docs/ROADMAP.md) aligned with delivered behavior. Record significant accepted tradeoffs in [decisions](docs/DECISIONS.md). Update other docs when their content changes.
+
+## Verification
+
+Use the project's documented checks. Add regression coverage for fixes where practical. For a completed feature, follow the [verification workflow](.agents/skills/verify-feature/SKILL.md). For documentation changes, check links and run `git diff --check`. Report what changed, what was tested and anything that remains unverified.

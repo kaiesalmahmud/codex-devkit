@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Kickoff"
+  short_description: "Turn an idea into a scoped first release"
+  default_prompt: "Use $project-kickoff to plan my first release."
